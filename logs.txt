@@ -1,0 +1,5 @@
+2026-05-25 18:50:24 | REGISTRO | emilia | Contraseña corta
+2026-05-25 19:21:44 | REGISTRO | emi | Exitoso
+2026-05-25 19:21:59 | LOGIN | emi | Acceso exitoso
+2026-05-25 19:23:32 | REGISTRO | dome | Exitoso
+2026-05-25 19:23:45 | LOGIN | dome | Acceso exitoso

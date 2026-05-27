@@ -1,0 +1,9 @@
+com\loginmvc\Main.class
+com\loginmvc\model\Usuario.class
+com\loginmvc\persistence\UsuarioDAO.class
+com\loginmvc\service\UsuarioService.class
+com\loginmvc\view\LoginView.class
+com\loginmvc\utils\HashUtil.class
+com\loginmvc\controller\UsuarioController.class
+com\loginmvc\service\LogService.class
+com\loginmvc\persistence\ConexionBD.class
